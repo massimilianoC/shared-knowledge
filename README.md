@@ -31,6 +31,7 @@ Current release: see [`VERSION`](VERSION) · [Changelog](CHANGELOG.md) · [Versi
 | [`rag-system/`](domains/rag-system/README.md) | Multi-tenant retrieval-augmented generation: double sandboxing, tenant-leakage audits, versioned embedding generations, hybrid retrieval, and quality benchmarks. | 3 skills, 1 agent, 11 knowledge files | [Package README](domains/rag-system/README.md) |
 | [`capture/`](domains/capture/README.md) | Server-side HTML rendering into screenshots and PDFs with headless Chromium, including pagination heuristics. | 2 skills, 1 agent, 6 knowledge files | [Package README](domains/capture/README.md) |
 | [`workflow-automation/`](domains/workflow-automation/README.md) | Durable typed node-graph workflows, execution runtime, and visual orchestration. | 1 skill, 2 knowledge files | [Package README](domains/workflow-automation/README.md) |
+| [`product-onboarding/`](domains/product-onboarding/README.md) | Helping people start using a product: accessible in-app guided tours and narrated demo videos with captions. | 2 skills | [Package README](domains/product-onboarding/README.md) |
 
 The complete inventory, file by file, is in the [package catalog](MAP.md). Planned packages are listed in the [roadmap](ROADMAP.md).
 
@@ -71,7 +72,7 @@ Example: to design a multi-tenant knowledge assistant, begin with the [multi-ten
 Use this procedure when you have this repository's public URL or local path and need guidance for another project.
 
 1. Read this file, then [`domains/README.md`](domains/README.md).
-2. Match the request to one package: `spec-first-agentic-development` for project methodology, `llm-provider` for generative or typed-decision model integration, `rag-system` for multi-tenant retrieval, `workflow-automation` for durable workflow platforms, or `capture` for screenshot/PDF generation.
+2. Match the request to one package: `spec-first-agentic-development` for project methodology, `llm-provider` for generative or typed-decision model integration, `rag-system` for multi-tenant retrieval, `workflow-automation` for durable workflow platforms, `product-onboarding` for guided tours and demo videos, or `capture` for screenshot/PDF generation.
 3. Read only that package's `README.md`; do not load unrelated packages.
 4. Select the smallest suitable artifact:
    - choose an **agent** for an end-to-end workflow;

@@ -11,6 +11,7 @@ Each directory in this folder is a self-contained knowledge package. It can be c
 | [`rag-system/`](rag-system/README.md) | Architecture-neutral multi-tenant RAG isolation, embedding generations, retrieval lifecycle, and quality controls. | [`rag-system/README.md`](rag-system/README.md) |
 | [`capture/`](capture/README.md) | Server-side HTML, screenshot, and PDF artifact capture. | [`capture/README.md`](capture/README.md) |
 | [`workflow-automation/`](workflow-automation/README.md) | Durable automated workflows with a typed node graph and visual runtime UI. | [`workflow-automation/README.md`](workflow-automation/README.md) |
+| [`product-onboarding/`](product-onboarding/README.md) | In-app guided tours and narrated product demo videos. | [`product-onboarding/README.md`](product-onboarding/README.md) |
 
 ## Agent selection and import
 
