@@ -2,6 +2,12 @@
 
 All notable public releases are recorded here. Release identifiers follow the [versioning policy](VERSIONING.md).
 
+## 2026.12.30.1-feat.product-onboarding — 2026-12-30
+
+### Added
+
+- `product-onboarding` package with two self-contained skills: `guided-product-tours` (accessible in-app tours, with a tested runner) and `product-demo-videos` (scripted, narrated, captioned demo videos, with a voice track check that rejects missing sentences).
+
 ## 2026.11.06.2-docs.library — 2026-11-06
 
 ### Added

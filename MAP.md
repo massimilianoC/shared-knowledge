@@ -10,6 +10,7 @@ Repository-only [example validation](validation/README.md) is maintained separat
 | --- | --- | --- |
 | `capture/` | 2 skills, 1 agents, 6 knowledge files | [capture/ README](domains/capture/README.md) |
 | `llm-provider/` | 11 skills, 3 agents, 13 knowledge files | [llm-provider/ README](domains/llm-provider/README.md) |
+| `product-onboarding/` | 2 skills, 0 agents, 0 knowledge files | [product-onboarding/ README](domains/product-onboarding/README.md) |
 | `rag-system/` | 3 skills, 1 agent, 11 knowledge files | [rag-system/ README](domains/rag-system/README.md) |
 | `spec-first-agentic-development/` | 15 skills, 2 agents, 19 knowledge files | [spec-first-agentic-development/ README](domains/spec-first-agentic-development/README.md) |
 | `workflow-automation/` | 1 skill, 0 agents, 2 knowledge files | [workflow-automation/ README](domains/workflow-automation/README.md) |
@@ -93,6 +94,17 @@ Entry point: [domains/llm-provider/README.md](domains/llm-provider/README.md)
 | File | Purpose |
 | --- | --- |
 | [classification-benchmark-kit](domains/llm-provider/templates/classification-benchmark-kit/README.md) | Portable typed-classifier benchmark harness, task example, and smoke-test dataset |
+
+## Package: `product-onboarding/`
+
+Entry point: [domains/product-onboarding/README.md](domains/product-onboarding/README.md)
+
+### Skills
+
+| Class | File | Purpose |
+| --- | --- | --- |
+| `general` | [guided-product-tours](domains/product-onboarding/skills/guided-product-tours.md) | Skill: Guided Product Tours |
+| `general` | [product-demo-videos](domains/product-onboarding/skills/product-demo-videos.md) | Skill: Product Demo Videos |
 
 ## Package: `rag-system/`
 
